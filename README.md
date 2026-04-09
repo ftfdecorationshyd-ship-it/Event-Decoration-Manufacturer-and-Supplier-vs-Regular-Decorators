@@ -1,0 +1,2 @@
+# Event-Decoration-Manufacturer-and-Supplier-vs-Regular-Decorators
+FTF Decorations is a leading event decoration manufacturer and supplier in Hyderabad, offering premium-quality wedding décor, mandaps, stage setups, event props, and decoration materials. With in-house manufacturing, the company ensures high-quality products, customized designs, and cost-effective solutions for weddings, corporate events, 
